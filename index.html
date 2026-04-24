@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Talk to Jason — HVAC/R Zoning Control Systems Consultant</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #f5f5f3; color: #1a1a1a; min-height: 100vh; display: flex; align-items: flex-start; justify-content: center; padding: 2rem 1rem; }
+    .container { max-width: 640px; width: 100%; }
+    .hero { text-align: center; padding: 3rem 1rem 2rem; }
+    .avatar { width: 80px; height: 80px; border-radius: 50%; background: #faece7; color: #993C1D; font-size: 28px; font-weight: 500; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; }
+    .company { font-size: 16px; font-weight: 600; color: #185FA5; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.75rem; }
+    h1 { font-size: 28px; font-weight: 500; margin-bottom: 0.5rem; }
+    .subtitle { font-size: 16px; color: #555; margin-bottom: 0.5rem; }
+    .badge { display: inline-block; background: #eaf3de; color: #3b6d11; font-size: 12px; padding: 4px 12px; border-radius: 8px; margin-top: 0.5rem; }
+    .card { background: #fff; border: 0.5px solid #ddd; border-radius: 12px; padding: 1.5rem; margin-bottom: 1.5rem; }
+    .card h2 { font-size: 16px; font-weight: 500; margin-bottom: 1rem; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .grid-item { background: #f5f5f3; border-radius: 8px; padding: 0.75rem 1rem; }
+    .grid-item p:first-child { font-size: 13px; font-weight: 500; margin-bottom: 3px; }
+    .grid-item p:last-child { font-size: 12px; color: #777; }
+    .cta-card { background: #fff; border: 0.5px solid #ddd; border-radius: 12px; padding: 1.5rem; margin-bottom: 1.5rem; text-align: center; }
+    .cta-card p { font-size: 15px; color: #555; margin-bottom: 1.25rem; }
+    .widget-wrapper { display: flex; justify-content: center; align-items: center; margin-top: 0.5rem; }
+    .footer { text-align: center; font-size: 12px; color: #888; padding: 1rem 0; }
+  </style>
+</head>
+<body>
+<div class="container">
+  <div class="hero">
+    <div class="avatar">J</div>
+    <p class="company">HeatLab HVAC/R & Energy Consultation</p>
+    <h1>Jason — AI Consultant</h1>
+    <p class="subtitle">HVAC/R Zoning Control Systems Specialist</p>
+    <span class="badge">Available now</span>
+  </div>
+  <div class="card">
+    <h2>What Jason can help with</h2>
+    <div class="grid">
+      <div class="grid-item"><p>Zoning design</p><p>Customize comfort in every room</p></div>
+      <div class="grid-item"><p>Control systems</p><p>Smart thermostats and zone controllers</p></div>
+      <div class="grid-item"><p>Damper selection</p><p>Choose the right components for your system</p></div>
+      <div class="grid-item"><p>Energy savings</p><p>Heat and cool only what you need</p></div>
+    </div>
+  </div>
+  <div class="cta-card">
+    <p>Unbiased consultation designed to give you clarity.</p>
+    <div class="widget-wrapper">
+      <vapi-widget
+        public-key="bfedd353-9ef8-4b96-866d-0760f4193d2e"
+        assistant-id="5920bd97-80ea-415b-a065-92df1981cbbc"
+        mode="voice"
+        theme="light"
+        size="compact"
+        accent-color="#185FA5"
+        button-base-color="#185FA5"
+        button-accent-color="#FFFFFF"
+        main-label="Talk with Jason"
+        start-button-text="Start Consultation"
+        end-button-text="End Call"
+        empty-voice-message="Click the button below to start your free consultation"
+      ></vapi-widget>
+    </div>
+  </div>
+  <div class="footer">Powered by Vapi AI &nbsp;·&nbsp; Jason AI Consulting</div>
+</div>
+<script src="https://unpkg.com/@vapi-ai/client-sdk-react/dist/embed/widget.umd.js" async type="text/javascript"></script>
+</body>
+</html>
